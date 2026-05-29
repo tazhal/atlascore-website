@@ -1,0 +1,16 @@
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Visual companion
+.superpowers/
+.playwright-mcp/
+
+# Logs
+*.log
+*.output
+
+# OS
+.DS_Store
+Thumbs.db

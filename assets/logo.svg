@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440">
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@700&amp;display=swap');</style>
+    <!-- Gradient for large glacier -->
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#2EF0E0"/>
+      <stop offset="100%" stop-color="#17B8A8"/>
+    </linearGradient>
+    <!-- Gradient for small glacier -->
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#21D4C3"/>
+      <stop offset="100%" stop-color="#13A898"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ═══ ГОРЫ (контуры, без заливки) ══════════════════════ -->
+
+  <!-- Гора 1 — большая, левая (два штриха, нет основания) -->
+  <polyline points="122,293 255,57 387,293"
+    fill="none" stroke="#ffffff" stroke-width="14"
+    stroke-linejoin="miter" stroke-linecap="round"/>
+
+  <!-- Гора 2 — средняя, перекрывает гору 1 -->
+  <polyline points="231,293 305,194 379,293"
+    fill="none" stroke="#ffffff" stroke-width="14"
+    stroke-linejoin="miter" stroke-linecap="round"/>
+
+  <!-- Гора 3 — маленькая, правая, только контур -->
+  <polyline points="354,293 396,236 438,293"
+    fill="none" stroke="#ffffff" stroke-width="11"
+    stroke-linejoin="miter" stroke-linecap="round"/>
+
+  <!-- ═══ ЛЕДНИКИ (бирюзовые с зубчатым краем) ═════════════ -->
+
+  <!-- Ледник горы 1 — большой -->
+  <polygon
+    points="255,57
+            326,196  314,184  302,196  290,184  278,196
+            266,184  254,196  242,184  230,196  218,184
+            206,196  193,184  183,196"
+    fill="url(#g1)"/>
+
+  <!-- Ледник горы 2 — маленький -->
+  <polygon
+    points="305,194
+            335,240  326,230  317,240  308,230
+            299,240  290,230  281,240  276,240"
+    fill="url(#g2)"/>
+
+  <!-- ═══ ТЕКСТ ══════════════════════════════════════════════ -->
+
+  <!-- Буква A: ∧-форма без перекладины, сдвинута к центру -->
+  <polyline points="108,395 130,349 152,395"
+    fill="none" stroke="#ffffff" stroke-width="7.5"
+    stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Точка слева от A -->
+  <circle cx="99" cy="387" r="4.2" fill="#ffffff"/>
+
+  <!-- tlasCore — l и C бирюзовые, буквы плотнее -->
+  <text y="395"
+    font-family="'Nunito','Poppins','Montserrat',sans-serif"
+    font-size="52" font-weight="700" letter-spacing="-0.5">
+    <tspan x="156" fill="#ffffff">t</tspan>
+    <tspan fill="#21D4C3">l</tspan>
+    <tspan fill="#ffffff">as</tspan>
+    <tspan fill="#21D4C3">C</tspan>
+    <tspan fill="#ffffff">ore</tspan>
+  </text>
+
+</svg>

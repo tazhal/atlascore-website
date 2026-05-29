@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 22 398 262">
+  <!-- Mountain 1: large, left -->
+  <polygon points="42,272 172,36 302,272" fill="#3C4658"/>
+  <!-- Mountain 1 snow cap -->
+  <polygon points="148,96 172,36 196,96 187,85 179,99 172,78 165,99 157,85" fill="#2DD4BF"/>
+  <!-- Mountain 2: medium -->
+  <polygon points="155,272 244,112 328,272" fill="#3C4658"/>
+  <!-- Mountain 2 snow cap -->
+  <polygon points="222,142 244,112 266,142 258,131 250,144 244,129 238,144 230,131" fill="#2DD4BF"/>
+  <!-- Mountain 3: outline only -->
+  <polyline points="300,272 358,164 416,272" fill="none" stroke="#3C4658" stroke-width="20" stroke-linejoin="miter" stroke-linecap="butt"/>
+</svg>
