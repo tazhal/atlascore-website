@@ -1,7 +1,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const root = 'c:/Project';
+const root = 'D:/Project/atlascore';
 
 const types = {
   '.html': 'text/html',
